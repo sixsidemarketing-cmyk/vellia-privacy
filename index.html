@@ -51,6 +51,11 @@
       padding-top: 20px;
       border-top: 1px solid var(--rule);
     }
+    h3 {
+      font-size: 1.05rem;
+      color: var(--heading);
+      margin: 26px 0 10px;
+    }
     .updated {
       color: var(--muted);
       font-style: italic;
@@ -62,6 +67,13 @@
     strong { color: var(--text); }
     a { color: var(--accent); }
     .intro { margin-bottom: 8px; }
+    .contact {
+      margin: 0 0 16px;
+      padding: 14px 16px;
+      background: color-mix(in srgb, var(--accent) 8%, transparent);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+    }
     footer {
       margin-top: 48px;
       padding-top: 20px;
@@ -79,63 +91,378 @@
 <body>
   <main class="page">
     <h1>Vellia Privacy Policy</h1>
-    <p class="updated">Last updated: August 21, 2026</p>
+    <p class="updated">Last Updated: August 22, 2026</p>
 
-    <p class="intro">Vellia (“we,” “us,” “our”) respects your privacy. This policy explains what information Vellia collects, how it’s used, and the choices you have. Vellia is developed by SIXSIDE MARKETING INC.</p>
+    <p class="intro">Vellia is developed and operated by SIXSIDE MARKETING INC. (“Vellia,” “we,” “us,” or “our”).</p>
+    <p>Your privacy is important to us. Vellia is designed to minimize the collection and transmission of personal information, particularly information relating to your health and wellness.</p>
+    <p>This Privacy Policy explains what information Vellia collects or processes, how and why we use it, when information may be shared with service providers, how long information is retained, and the choices and rights available to you.</p>
+    <p>By using Vellia, you acknowledge the practices described in this Privacy Policy. Where applicable law requires consent, we will ask for that consent separately.</p>
 
-    <h2>Information We Collect</h2>
+    <h2>1. Information We Process</h2>
+    <p>Vellia processes different categories of information depending on the features you choose to use.</p>
 
-    <p><strong>Stored only on your device.</strong> The following information is stored locally on your device using Apple’s SwiftData framework and is never transmitted to our servers or any third party unless you use the “Ask Vellia” feature (see below):</p>
+    <h3>1.1 Information Stored Locally on Your Device</h3>
+    <p>The following information is designed to be stored locally on your device using Apple’s SwiftData framework:</p>
     <ul>
-      <li>Symptom logs, including type, severity, date, and any notes you add</li>
-      <li>Menstrual cycle and period dates</li>
-      <li>Your onboarding profile: first name, age range, self-reported cycle status, symptoms of interest, and goals</li>
-      <li>Your conversation history with Ask Vellia</li>
+      <li>symptom logs, including symptom type, severity, date, and notes you choose to enter;</li>
+      <li>menstrual-cycle and period information;</li>
+      <li>onboarding information, including your first name, age range, self-reported cycle status, symptoms of interest, and wellness goals;</li>
+      <li>your Ask Vellia conversation history.</li>
     </ul>
-    <p>This data stays on your device. Deleting the app deletes this data.</p>
+    <p>Except as specifically described in the Ask Vellia section below, this information is not transmitted to Vellia’s servers or shared with third parties by Vellia.</p>
+    <p>Your locally stored information remains on your device unless you use a feature that specifically requires transmission.</p>
+    <p>Removing Vellia from your device is intended to remove information stored solely within the application’s local storage. However, device-level backups or operating-system functionality controlled by Apple may operate independently of Vellia. Vellia does not control Apple’s device backup processes.</p>
+    <p>Vellia does not use iCloud or CloudKit to synchronize your personal health and wellness information between devices.</p>
 
-    <p><strong>Sent to our servers (Community feature only).</strong> If you choose to sign in and use the Community feature, the following is stored on our servers (Google Firebase/Firestore):</p>
+    <h2>2. Health and Wellness Information</h2>
+    <p>Some information you choose to enter into Vellia may be considered sensitive personal information, including information about:</p>
     <ul>
-      <li>The text of posts you submit</li>
-      <li>Your first name, shown alongside your posts as your display name</li>
-      <li>A unique identifier tied to your Apple ID sign-in</li>
+      <li>menstrual cycles;</li>
+      <li>symptoms;</li>
+      <li>menopause or perimenopause experiences;</li>
+      <li>sleep;</li>
+      <li>mood;</li>
+      <li>physical or emotional wellness; and</li>
+      <li>other health-related information you voluntarily provide.</li>
     </ul>
-    <p>Approved community posts are visible to other signed-in users. Pending, flagged, or removed posts are visible only to you (and, where applicable, our moderation process).</p>
+    <p>We treat this information as sensitive.</p>
+    <p>Vellia is designed to collect and process only the information reasonably necessary to provide the features you choose to use.</p>
+    <p>We do not sell health or wellness information.</p>
+    <p>We do not use health or wellness information for targeted advertising.</p>
+    <p>We do not use health or wellness information to build advertising profiles.</p>
+    <p>We do not provide health or wellness information to data brokers.</p>
 
-    <h2>Ask Vellia (AI Chat)</h2>
-    <p>When you ask Vellia a question, your question — along with a brief summary of your recently logged symptoms, to help provide a relevant answer — is sent to Anthropic, the company that provides the AI technology behind Ask Vellia, for the purpose of generating a response. This is the only time your logged health information leaves your device.</p>
-    <p>Your conversation history is stored locally on your device only. It is not stored on our servers. You can clear your Ask Vellia conversation history at any time from within the app.</p>
-    <p>We do not store the content of your questions or Vellia’s answers on our servers. We retain only anonymous technical metadata (such as message length) for service monitoring.</p>
-    <p>If your message appears to describe a mental health crisis or urgent medical concern, Vellia will not send it to the AI and will instead show you information about getting immediate help.</p>
+    <h2>3. Ask Vellia and Artificial Intelligence</h2>
 
-    <h2>Sign In</h2>
-    <p>Vellia uses Sign in with Apple for account creation, used only for the Community feature. You are not required to create an account to use any other part of the app. We do not receive your email address unless you explicitly choose to share it during Apple’s sign-in process, and Vellia does not use it.</p>
-
-    <h2>What We Don’t Do</h2>
+    <h3>3.1 How Ask Vellia Works</h3>
+    <p>Ask Vellia is an optional AI-powered wellness information feature.</p>
+    <p>When you voluntarily submit a question to Ask Vellia, Vellia may send:</p>
     <ul>
-      <li>Vellia does not access Apple Health or HealthKit data.</li>
-      <li>Vellia does not use analytics or advertising tracking SDKs.</li>
-      <li>Vellia does not sell your data.</li>
+      <li>the text of your question; and</li>
+      <li>a limited summary of relevant recently logged symptoms or wellness information</li>
     </ul>
+    <p>to our artificial intelligence service provider, Anthropic, for the purpose of generating a response.</p>
+    <p>We intend to send only information reasonably necessary to provide a relevant response.</p>
+    <p>Your complete Vellia health history is not intended to be transmitted unless it is necessary for the specific functionality you have requested.</p>
+    <p>Whenever reasonably possible, Vellia avoids including direct account identifiers such as your email address or Apple account information in requests sent to the AI provider.</p>
 
-    <h2>Your Choices</h2>
+    <h3>3.2 Consent to AI Processing</h3>
+    <p>Before your first question is sent to Ask Vellia, Vellia will show you a disclosure explaining that your question and a brief summary of your recently logged symptoms will be sent to Anthropic to generate a response. You must choose to continue before your message is sent.</p>
+    <p>You are not required to use Ask Vellia.</p>
+    <p>If you do not want your information transmitted to Anthropic, you should not use Ask Vellia.</p>
+    <p>Declining to use Ask Vellia does not prevent you from using other Vellia features that do not require AI processing.</p>
+
+    <h3>3.3 AI Conversation Storage</h3>
+    <p>Vellia does not store the contents of your Ask Vellia questions or AI-generated answers on Vellia’s servers.</p>
+    <p>Your Ask Vellia conversation history is stored locally on your device.</p>
+    <p>You may clear your locally stored Ask Vellia conversation history from within the app.</p>
+
+    <h3>3.4 Anthropic Processing and Retention</h3>
+    <p>Information transmitted through Ask Vellia is processed by Anthropic under Anthropic’s applicable commercial/API privacy and data-processing practices.</p>
+    <p>Vellia does not control Anthropic’s independent legal obligations or security-enforcement requirements.</p>
+
+    <h2>4. Important Information About Ask Vellia</h2>
+    <p>Ask Vellia provides general educational and wellness information.</p>
+    <p>Ask Vellia:</p>
     <ul>
-      <li><strong>Delete your account:</strong> You can delete your account at any time from within the app. This removes your Apple sign-in record and your community posts from our servers.</li>
-      <li><strong>Clear your AI chat history:</strong> Available anytime within the Ask Vellia screen.</li>
-      <li><strong>Delete all local data:</strong> Deleting the app from your device removes all locally stored symptom logs, cycle data, profile information, and chat history.</li>
+      <li>is not a doctor;</li>
+      <li>does not provide medical diagnoses;</li>
+      <li>does not establish a doctor-patient relationship;</li>
+      <li>is not a substitute for a licensed healthcare professional;</li>
+      <li>should not be relied upon for emergencies or urgent medical decisions.</li>
+    </ul>
+    <p>AI-generated information can be incomplete, inaccurate, outdated, or inappropriate for your specific circumstances.</p>
+    <p>You should consult an appropriately qualified healthcare professional regarding medical symptoms, diagnoses, medications, treatment decisions, or other medical concerns.</p>
+    <p>If Vellia detects certain language that appears to indicate an urgent medical or mental-health concern, the app may display safety information instead of sending the message to the AI service.</p>
+    <p>This detection process may not identify every emergency or urgent situation.</p>
+
+    <h2>5. Community Feature</h2>
+    <p>Vellia may offer an optional Community feature.</p>
+    <p>If you choose to create an account and participate in the Community, certain information may be stored on Vellia’s backend infrastructure through Google Firebase / Firestore.</p>
+    <p>This may include:</p>
+    <ul>
+      <li>Community posts you submit;</li>
+      <li>your display name;</li>
+      <li>an app-specific account identifier associated with Sign in with Apple;</li>
+      <li>information needed to operate, secure, moderate, or administer the Community.</li>
+    </ul>
+    <p>Approved Community posts may be visible to other signed-in Vellia users.</p>
+    <p>Pending, reported, restricted, removed, or otherwise moderated content may be visible only to you and authorized moderation or administrative systems as appropriate.</p>
+
+    <h3>5.1 Information You Post Publicly</h3>
+    <p>You should avoid posting information in the Community that you do not want other users to see.</p>
+    <p>Depending on the feature, Community content may include sensitive information that you voluntarily choose to disclose.</p>
+    <p>Vellia does not require you to disclose detailed health information publicly.</p>
+    <p>You are responsible for deciding what personal information you include in a Community post.</p>
+
+    <h2>6. Sign in with Apple</h2>
+    <p>Vellia uses Sign in with Apple for account functionality associated with the Community.</p>
+    <p>You are not required to create a Community account to use Vellia features that do not require an account.</p>
+    <p>When you use Sign in with Apple, Apple provides Vellia with an app-specific identifier that allows us to recognize your account.</p>
+    <p>Depending on the choices you make during Apple’s sign-in process, Apple may also provide an email address or private relay email address.</p>
+    <p>Vellia does not use your email address for advertising or marketing unless you separately and expressly consent to receive such communications.</p>
+    <p>Apple independently processes information associated with Sign in with Apple according to Apple’s own terms and privacy practices.</p>
+
+    <h2>7. Technical and Operational Information</h2>
+    <p>Vellia may process limited technical information necessary to operate, secure, troubleshoot, and maintain the service.</p>
+    <p>This may include information such as:</p>
+    <ul>
+      <li>request or response size;</li>
+      <li>timestamps;</li>
+      <li>error information;</li>
+      <li>application version;</li>
+      <li>device or operating-system information where technically necessary;</li>
+      <li>security or abuse-prevention information.</li>
+    </ul>
+    <p>We do not use this information to create advertising profiles.</p>
+    <p>Where technical information can reasonably be associated with an identifiable person, we treat it as personal information.</p>
+    <p>We aim to minimize the amount of technical information retained.</p>
+
+    <h2>8. Information We Do Not Collect or Use</h2>
+    <p>Unless this Privacy Policy is updated and users are provided any notice or consent required by law, Vellia does not:</p>
+    <ul>
+      <li>sell personal information;</li>
+      <li>sell health information;</li>
+      <li>use third-party advertising tracking SDKs;</li>
+      <li>use personal health information for targeted advertising;</li>
+      <li>access Apple Health or HealthKit data;</li>
+      <li>use health information for advertising or marketing profiling;</li>
+      <li>provide personal health information to data brokers;</li>
+      <li>use Community information to determine eligibility for employment, insurance, credit, housing, or similar decisions.</li>
     </ul>
 
-    <h2>Data Security</h2>
-    <p>Community data is protected by server-side access rules: you can only edit or delete your own posts, and unapproved posts are visible only to their author.</p>
+    <h2>9. Service Providers</h2>
+    <p>Vellia relies on a limited number of service providers to operate certain features.</p>
 
-    <h2>Children’s Privacy</h2>
-    <p>Vellia is not directed at anyone under 17 and is not intended for use by children.</p>
+    <h3>Anthropic</h3>
+    <p>Purpose: Artificial intelligence processing for Ask Vellia.</p>
+    <p>When you use Ask Vellia, your question and limited relevant wellness context may be processed by Anthropic to generate a response.</p>
 
-    <h2>Changes to This Policy</h2>
-    <p>We may update this policy from time to time. We’ll update the “Last updated” date above when we do.</p>
+    <h3>Google Firebase / Firestore</h3>
+    <p>Purpose: Backend infrastructure supporting features such as Community accounts, Community content, security, moderation, and related functionality.</p>
 
-    <h2>Contact Us</h2>
-    <p>Questions about this policy or your data can be sent to: <strong><a href="mailto:contact@sixsidemarketing.com">contact@sixsidemarketing.com</a></strong></p>
+    <h3>Apple</h3>
+    <p>Purpose: Sign in with Apple and operating-system functionality associated with the Vellia iOS application.</p>
+
+    <p>We expect service providers that process personal information on our behalf to maintain protections appropriate to the nature and sensitivity of the information they process.</p>
+    <p>Service providers may process information according to their own legal obligations and applicable agreements with us.</p>
+
+    <h2>10. International Processing of Information</h2>
+    <p>Some of Vellia’s service providers operate infrastructure outside Canada, including in the United States and potentially other jurisdictions.</p>
+    <p>As a result, personal information processed by those providers may be transferred to, stored in, or accessed from jurisdictions outside your province or country.</p>
+    <p>Information located in another jurisdiction may be subject to the laws of that jurisdiction and may be accessible to courts, law-enforcement agencies, regulators, or government authorities where permitted by applicable law.</p>
+    <p>We take reasonable steps to use service providers with privacy and security protections appropriate to the sensitivity of the information involved.</p>
+
+    <h2>11. How We Use Information</h2>
+    <p>Where applicable, we process personal information for purposes including:</p>
+    <ul>
+      <li>providing features you request;</li>
+      <li>maintaining your Vellia experience;</li>
+      <li>generating Ask Vellia responses;</li>
+      <li>operating the Community;</li>
+      <li>authenticating Community accounts;</li>
+      <li>reviewing or moderating Community content;</li>
+      <li>detecting fraud, abuse, security incidents, or violations of our rules;</li>
+      <li>maintaining application reliability;</li>
+      <li>troubleshooting technical problems;</li>
+      <li>fulfilling legal obligations;</li>
+      <li>protecting Vellia, our users, and others.</li>
+    </ul>
+    <p>We will not use personal information for a materially different purpose without providing appropriate notice and obtaining additional consent where required by law.</p>
+
+    <h2>12. Data Minimization</h2>
+    <p>Vellia follows a data-minimization approach.</p>
+    <p>We aim to collect, transmit, and retain only information reasonably necessary for the applicable functionality.</p>
+    <p>In particular, Vellia is designed so that sensitive wellness information remains on your device whenever server-side processing is not reasonably necessary.</p>
+    <p>When Ask Vellia requires information about your recent symptoms, we aim to provide only relevant context rather than unnecessarily transmitting your entire history.</p>
+
+    <h2>13. Data Retention</h2>
+    <p>Different categories of information have different retention periods.</p>
+
+    <h3>Local Device Information</h3>
+    <p>Symptom logs, cycle information, onboarding information, and Ask Vellia conversation history stored locally remain on your device until you delete them through available app functionality or remove the application, subject to device-level backup functionality outside Vellia’s control.</p>
+
+    <h3>Community Account Information</h3>
+    <p>Community account information is retained while your Community account remains active and for a limited period afterward where reasonably necessary to complete deletion, protect against fraud or abuse, meet legal obligations, resolve disputes, or maintain security records.</p>
+
+    <h3>Community Posts</h3>
+    <p>Community posts are generally retained until:</p>
+    <ul>
+      <li>you delete them;</li>
+      <li>you delete your Community account;</li>
+      <li>Vellia removes them under its Community rules; or</li>
+      <li>they are otherwise no longer reasonably necessary for the operation or protection of the Community.</li>
+    </ul>
+    <p>Copies may temporarily remain in restricted backups or system logs until those records are overwritten or deleted through ordinary retention cycles.</p>
+
+    <h3>AI Information</h3>
+    <p>Vellia itself does not retain Ask Vellia question or answer content on its servers.</p>
+    <p>Anthropic may retain information transmitted through its API according to Anthropic’s own applicable retention practices.</p>
+
+    <h3>Technical and Security Information</h3>
+    <p>Limited technical, security, moderation, and operational information may be retained only for as long as reasonably necessary for security, service reliability, dispute resolution, fraud or abuse prevention, compliance, or legal obligations.</p>
+    <p>We periodically review information under our control and delete or de-identify information that is no longer reasonably necessary for its identified purpose, subject to applicable legal requirements.</p>
+
+    <h2>14. Account and Data Deletion</h2>
+    <p>You may delete your Community account through the account-deletion functionality available within Vellia.</p>
+    <p>Deleting your Community account is intended to remove or initiate deletion of:</p>
+    <ul>
+      <li>your Community account identifier;</li>
+      <li>your Community profile information; and</li>
+      <li>Community posts associated with your account,</li>
+    </ul>
+    <p>subject to limited exceptions described in this Privacy Policy.</p>
+    <p>Information may be retained where reasonably necessary to:</p>
+    <ul>
+      <li>comply with applicable law;</li>
+      <li>investigate fraud, abuse, or security incidents;</li>
+      <li>establish, exercise, or defend legal claims;</li>
+      <li>maintain legally required records;</li>
+      <li>complete ordinary backup-deletion cycles.</li>
+    </ul>
+    <p>Where retained for one of these purposes, access will be restricted as appropriate.</p>
+
+    <h2>15. Your Privacy Choices and Rights</h2>
+    <p>Depending on applicable law and the information we hold about you, you may have the right to:</p>
+    <ul>
+      <li>request access to personal information under our control;</li>
+      <li>ask how personal information has been used or disclosed;</li>
+      <li>request correction of inaccurate or incomplete personal information;</li>
+      <li>request deletion of certain personal information;</li>
+      <li>withdraw consent to certain processing, subject to legal or contractual restrictions and reasonable notice;</li>
+      <li>challenge our compliance with applicable privacy requirements.</li>
+    </ul>
+    <p>Because much of Vellia’s health and wellness information is stored exclusively on your device, Vellia may not have access to that information and therefore may be unable to retrieve it for you.</p>
+    <p>You may manage locally stored information using features available within the app.</p>
+    <p>You may stop the disclosure of information to Anthropic by discontinuing use of Ask Vellia.</p>
+    <p>You may delete your Community account using the functionality available within the app.</p>
+    <p>Privacy-related requests can also be sent to:</p>
+    <p class="contact">Privacy Officer<br>SIXSIDE MARKETING INC.<br>Email: <a href="mailto:contact@sixsidemarketing.com">contact@sixsidemarketing.com</a></p>
+    <p>We may need to verify your identity before completing certain privacy requests.</p>
+
+    <h2>16. Withdrawing Consent</h2>
+    <p>Where Vellia relies on your consent, you may withdraw that consent at any time, subject to applicable legal or contractual restrictions.</p>
+    <p>Withdrawal may affect our ability to provide a feature that requires the relevant information.</p>
+    <p>For example:</p>
+    <ul>
+      <li>you can stop AI processing by no longer using Ask Vellia;</li>
+      <li>you may delete your Community account if you no longer want Community information maintained;</li>
+      <li>you may remove locally stored information through available app controls.</li>
+    </ul>
+    <p>We will explain any material consequences of withdrawing consent where required.</p>
+
+    <h2>17. Data Security</h2>
+    <p>We use reasonable administrative, organizational, and technical safeguards designed to protect personal information against unauthorized:</p>
+    <ul>
+      <li>access;</li>
+      <li>use;</li>
+      <li>disclosure;</li>
+      <li>alteration;</li>
+      <li>loss;</li>
+      <li>theft;</li>
+      <li>copying; or</li>
+      <li>destruction.</li>
+    </ul>
+    <p>Safeguards may include access controls, authentication mechanisms, server-side authorization rules, encryption provided by applicable platforms and service providers, restricted administrative access, secure development practices, monitoring, and other measures appropriate to the sensitivity of the information.</p>
+    <p>Community access controls are designed so that users can modify or delete only content they are authorized to manage.</p>
+    <p>No electronic transmission, device, application, or storage system can be guaranteed to be completely secure.</p>
+    <p>Accordingly, we cannot guarantee absolute security.</p>
+
+    <h2>18. Privacy and Security Incidents</h2>
+    <p>If we become aware of a privacy or security incident involving personal information under our control, we will investigate and respond in accordance with applicable law.</p>
+    <p>Where required, we may notify:</p>
+    <ul>
+      <li>affected individuals;</li>
+      <li>privacy regulators;</li>
+      <li>service providers;</li>
+      <li>law-enforcement or other authorities.</li>
+    </ul>
+    <p>We maintain procedures intended to identify, assess, document, mitigate, and respond to relevant privacy and security incidents.</p>
+
+    <h2>19. Children’s Privacy</h2>
+    <p>Vellia is intended for individuals who are 17 years of age or older.</p>
+    <p>Vellia is not directed to children under 17.</p>
+    <p>We do not knowingly seek to collect personal information from individuals under 17 through the service.</p>
+    <p>If we learn that personal information has been collected from a person under the applicable minimum age contrary to our policies, we may take reasonable steps to delete or restrict that information.</p>
+    <p>Parents or legal guardians who believe a minor has provided personal information to Vellia may contact our Privacy Officer.</p>
+
+    <h2>20. Community Safety and Moderation</h2>
+    <p>Community content may be reviewed, restricted, rejected, removed, or otherwise moderated where we reasonably believe it:</p>
+    <ul>
+      <li>violates our Community rules or Terms of Use;</li>
+      <li>threatens user safety;</li>
+      <li>contains abusive, unlawful, fraudulent, or harmful material;</li>
+      <li>infringes another person’s rights;</li>
+      <li>creates security or operational risks.</li>
+    </ul>
+    <p>Information associated with reported content may be temporarily retained where reasonably necessary to investigate reports, enforce our rules, prevent repeat abuse, or comply with legal obligations.</p>
+
+    <h2>21. Legal Disclosures</h2>
+    <p>We may disclose information where we reasonably believe disclosure is required or permitted by applicable law, including to:</p>
+    <ul>
+      <li>comply with a valid legal process;</li>
+      <li>respond to a lawful government request;</li>
+      <li>investigate fraud or security incidents;</li>
+      <li>protect the rights, safety, or property of Vellia, our users, or others;</li>
+      <li>establish, exercise, or defend legal claims.</li>
+    </ul>
+    <p>Where legally permitted and reasonably appropriate, we will seek to limit disclosures to the information necessary for the relevant purpose.</p>
+
+    <h2>22. Corporate Transactions</h2>
+    <p>If SIXSIDE MARKETING INC., Vellia, or relevant assets are involved in a merger, acquisition, financing, restructuring, sale of assets, insolvency proceeding, or similar corporate transaction, personal information may be transferred as part of that transaction where permitted by law.</p>
+    <p>Any recipient will be required to handle personal information in accordance with applicable privacy requirements.</p>
+    <p>Where required by law, we will provide notice or obtain consent.</p>
+
+    <h2>23. No Sale of Personal Information</h2>
+    <p>Vellia does not sell your personal information.</p>
+    <p>We do not sell:</p>
+    <ul>
+      <li>symptom information;</li>
+      <li>menstrual-cycle information;</li>
+      <li>wellness information;</li>
+      <li>AI conversations;</li>
+      <li>Community profile information;</li>
+      <li>Community posts;</li>
+      <li>account identifiers.</li>
+    </ul>
+    <p>If our practices materially change in the future, we will update this Privacy Policy and obtain any consent required by applicable law before implementing the new practice.</p>
+
+    <h2>24. No Advertising Based on Health Information</h2>
+    <p>Vellia does not use information about your menstrual cycle, symptoms, menopause, perimenopause, or other health or wellness information for targeted advertising.</p>
+    <p>We do not allow third-party advertisers to use this information to build advertising profiles.</p>
+
+    <h2>25. Apple Health and HealthKit</h2>
+    <p>Vellia does not currently access, collect, read, or write information through Apple Health or HealthKit.</p>
+    <p>If Vellia introduces Apple Health or HealthKit functionality in the future, this Privacy Policy will be updated before or when that functionality is introduced, and any permissions or consents required by Apple or applicable law will be obtained.</p>
+
+    <h2>26. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect:</p>
+    <ul>
+      <li>changes to Vellia;</li>
+      <li>new features;</li>
+      <li>changes to service providers;</li>
+      <li>changes in our privacy or security practices;</li>
+      <li>legal or regulatory developments.</li>
+    </ul>
+    <p>When we update this policy, we will revise the Last Updated date.</p>
+    <p>If a change materially affects how we collect, use, or disclose sensitive personal information, we may provide additional notice within Vellia or through another appropriate method.</p>
+    <p>Where applicable law requires new consent for a materially different use or disclosure, we will seek that consent before implementing the change.</p>
+
+    <h2>27. Accountability</h2>
+    <p>SIXSIDE MARKETING INC. is responsible for personal information under its control.</p>
+    <p>We have designated a Privacy Officer responsible for overseeing our privacy practices and responding to privacy-related questions, concerns, and requests.</p>
+    <p>Questions or concerns regarding Vellia’s handling of personal information may be directed to:</p>
+    <p class="contact">Privacy Officer<br>SIXSIDE MARKETING INC.<br>Email: <a href="mailto:contact@sixsidemarketing.com">contact@sixsidemarketing.com</a></p>
+
+    <h2>28. Questions and Complaints</h2>
+    <p>If you have a question, concern, complaint, access request, correction request, or deletion request relating to this Privacy Policy or Vellia’s privacy practices, please contact:</p>
+    <p class="contact">Privacy Officer<br>SIXSIDE MARKETING INC.<br>Email: <a href="mailto:contact@sixsidemarketing.com">contact@sixsidemarketing.com</a></p>
+    <p>We will review privacy complaints and requests in accordance with applicable law and may contact you if additional information is required to verify your identity or understand your request.</p>
+    <p>If you are not satisfied with our response, you may also have the right to contact the privacy regulator responsible for your jurisdiction.</p>
+
+    <h2>29. Contact Information</h2>
+    <p>Vellia<br>Operated by SIXSIDE MARKETING INC.</p>
+    <p>Privacy inquiries:<br><a href="mailto:contact@sixsidemarketing.com">contact@sixsidemarketing.com</a></p>
 
     <footer>© 2026 SIXSIDE MARKETING INC.</footer>
   </main>
